@@ -95,7 +95,7 @@ export function Portrait3D() {
           <div className="float-chip flex items-center gap-2 rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 shadow-xl shadow-black/40 backdrop-blur-md" style={{ animationDelay: "-4s" }}>
             <span className="rounded-lg bg-emerald-500/20 p-1.5 text-emerald-300"><BadgeCheck className="h-4 w-4" /></span>
             <span className="text-xs leading-tight">
-              <span className="block font-semibold text-white">Co-founder</span>
+              <span className="block font-semibold text-white">Founder</span>
               <span className="text-slate-400">Vetris Tech</span>
             </span>
           </div>
