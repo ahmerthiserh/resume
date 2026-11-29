@@ -3,9 +3,9 @@ import { PROFILE_DATA, PROJECTS, MOBILE_APPS, TECHNICAL_STACK, CREDENTIALS } fro
 /** The one official address of the site. Every canonical URL, sitemap entry and schema uses it. */
 export const SITE_URL = "https://www.ahmadisah.com.ng";
 
-export const SITE_TITLE = "Ahmad Isah — Full-Stack Software Engineer in Nigeria";
+export const SITE_TITLE = "Ahmad Isah — Full-Stack Developer | Web & Mobile Apps";
 export const SITE_DESCRIPTION =
-  "Ahmad Isah is a full-stack software engineer in Gombe, Nigeria, building mobile apps (Flutter), backend services (Node.js, Laravel) and payment systems. Co-founder and lead engineer at Vetris Tech.";
+  "Ahmad Isah is a full-stack developer who builds web and mobile apps for businesses worldwide: websites, Android and iOS apps, App Store and Google Play publishing, hosting and support, for new products and existing ones. Founder and lead engineer at Vetris Tech.";
 
 export const SITE_KEYWORDS = [
   "Ahmad Isah",
@@ -14,12 +14,15 @@ export const SITE_KEYWORDS = [
   "Ahmad Isah Gombe",
   "Ahmad Isah Vetris Tech",
   "ahmerthiserh",
+  "full-stack developer",
+  "web and mobile app developer",
+  "remote full-stack developer",
+  "React Native developer",
+  "Flutter developer",
+  "Laravel developer",
+  "Node.js developer",
+  "App Store and Google Play publishing",
   "full-stack software engineer Nigeria",
-  "Flutter developer Nigeria",
-  "Node.js developer Nigeria",
-  "Laravel developer Nigeria",
-  "fintech developer Nigeria",
-  "software engineer Gombe",
   "Vetris Tech",
 ];
 

@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
-export const alt = "Ahmad Isah — Full-Stack Software Engineer in Nigeria";
+export const alt = "Ahmad Isah — Full-Stack Developer | Web & Mobile Apps";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,14 +28,14 @@ export default async function OpengraphImage() {
 
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ fontSize: 92, fontWeight: 800, letterSpacing: -3, lineHeight: 1 }}>Ahmad Isah</div>
-            <div style={{ fontSize: 40, marginTop: 20, color: "#e2e8f0" }}>Full-Stack Software Engineer</div>
+            <div style={{ fontSize: 40, marginTop: 20, color: "#e2e8f0" }}>Full-Stack Developer</div>
             <div style={{ fontSize: 27, marginTop: 12, color: "#94a3b8" }}>
-              Mobile apps · Backend services · Payment systems
+              Web &amp; mobile apps · App Store &amp; Play · Hosting
             </div>
           </div>
 
           <div style={{ display: "flex", gap: 12, fontSize: 22, color: "#cbd5e1" }}>
-            {["Flutter", "Node.js", "Laravel", "Gombe, Nigeria"].map((t) => (
+            {["Laravel", "React", "React Native", "Flutter", "Worldwide"].map((t) => (
               <div
                 key={t}
                 style={{ padding: "8px 16px", borderRadius: 999, border: "1px solid rgba(255,255,255,0.18)", background: "rgba(255,255,255,0.06)" }}

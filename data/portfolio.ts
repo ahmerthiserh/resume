@@ -55,10 +55,10 @@ export interface CredentialItem {
 
 export const PROFILE_DATA = {
   name: "Ahmad Isah",
-  title: "Full-Stack Software Engineer | Mobile, Backend & Payments",
+  title: "Full-Stack Developer | Web & Mobile Apps, from Idea to App Store",
   availability: "Available for Contract & Remote Engagements",
-  bio: "Full-stack software engineer building mobile apps, backend services and payment systems with Flutter, Node.js and Laravel. Shipped Mini Mart, a marketplace live on the web, Google Play and the App Store; V Pay, a payment gateway that issues virtual bank accounts and reconciles webhook payments; and an offline-first POS that keeps retail stores selling through internet outages.",
-  location: "Gombe, Nigeria · GMT+1 (overlaps with Europe)",
+  bio: "Full-stack developer building web and mobile apps for businesses worldwide, new products and existing ones, with Laravel, Node.js, React, React Native and Flutter. I take apps from idea to the App Store and Google Play, then host and support them. Shipped Mini Mart, a marketplace live on the web, Google Play and the App Store; V Pay, a payment gateway that issues virtual bank accounts and reconciles webhook payments; and an offline-first POS that keeps retail stores selling through internet outages.",
+  location: "Nigeria · GMT+1 · Working remotely with clients worldwide",
   phone: "+2348061939536",
   phoneDisplay: "+234 806 193 9536",
   email: "ahmadisah6293@gmail.com",
@@ -141,7 +141,7 @@ export const PROJECTS: Project[] = [
     id: "mini-mart",
     wide: true,
     title: "Mini Mart (Multi-Platform Commerce Ecosystem)",
-    role: "Lead Engineer & Co-Founder",
+    role: "Founder & Lead Engineer",
     summary:
       "Cross-platform mobile and web marketplace built with Flutter and Node.js. Features location-based merchant discovery, cart management, and multi-channel checkout.",
     stack: ["Flutter", "Node.js", "PostgreSQL", "Hive", "Offline Cache"],
@@ -456,7 +456,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     company: "Vetris Tech",
     location: "Gombe / Remote",
-    role: "Lead Software Engineer & Technical Co-Founder",
+    role: "Founder & Lead Software Engineer",
     period: "2024 — Present",
     achievements: [
       "Lead engineering for 15+ web platforms and mobile apps across commerce, payments, telecom and the public sector, including 10 apps on Google Play and 4 on the App Store.",
