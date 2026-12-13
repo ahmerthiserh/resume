@@ -118,6 +118,65 @@ When Paystack tells Mini Mart a seller payout succeeded or failed, here's what h
 
 Each of these is an automated test, because "it worked when I tried it" isn't good enough for money.`,
   },
+  {
+    slug: "what-happens-when-you-type-a-web-address",
+    title: "What happens when you type a web address? The one-second journey",
+    description:
+      "DNS, requests, servers, packets and the lock icon: what really happens in the second between pressing Enter and seeing a web page, explained with a letter.",
+    date: "2026-12-13",
+    tags: ["Programming 101", "web basics", "DNS", "HTTP", "HTTPS", "beginners"],
+    body: `You type a web address, press Enter, and a page appears before you finish blinking. In that moment, your request may have crossed an ocean and come back. Here's the journey, step by step.
+
+## Think of sending a letter
+
+To send a letter you need four things: the person's name, their address, the letter itself, and someone to deliver it. Opening a website works exactly the same way.
+
+## Step 1: Find the address (DNS)
+
+Computers don't understand names like google.com. They find each other using numbers called IP addresses, something like 172.217.16.238.
+
+So before anything else, your device asks a DNS server: "What's the number for google.com?" DNS is the internet's contacts list. You know the name, it gives you the number.
+
+## Step 2: Send the request
+
+Now your browser writes a short message called an HTTP request: "Please send me your home page."
+
+It leaves through your Wi-Fi router, passes through your internet provider, and travels along cables, some of them lying on the ocean floor.
+
+## Step 3: The server answers
+
+A server is just a computer that's always on, waiting for requests. It reads yours, builds the page, and sends it back in small pieces called packets. Each packet can take a different road. Your device puts them back in order when they arrive.
+
+## Step 4: Your browser builds the page
+
+The browser reads three things:
+
+- HTML: the structure (headings, text, buttons).
+- CSS: the look (colours, fonts, layout).
+- JavaScript: the actions (what happens when you click).
+
+It puts them together, and the page appears. All of this usually takes less than a second.
+
+## That little lock icon
+
+The padlock means HTTPS: your letter was sealed before it left. Anyone in the middle sees an envelope, not your password or card number. If a site asks for your details and shows no lock, close it.
+
+## Why this matters if you're learning to code
+
+Almost every web problem lives in one of these steps: a domain pointing to the wrong address, a server that's down, a slow request, or a page that breaks in the browser. Once you know the journey, you know where to look.
+
+## The one sentence to remember
+
+Name, address, request, response, page: the web is a letter delivered in under a second.
+
+## Try it yourself (no code needed)
+
+Open https://dns.google/resolve?name=google.com and you'll be asking Google's DNS the same question your browser asks every time. Look for "data": that number is google.com's real address right now. Change google.com at the end of the link to your favourite website and try again.
+
+Want more lessons like this? Follow Programming 101 on WhatsApp: https://whatsapp.com/channel/0029VbE4Vm79mrGj34FBUl1W`,
+    originalUrl:
+      "https://www.linkedin.com/pulse/what-happens-when-you-type-web-address-one-second-journey-ahmad-isah-spy9e/",
+  },
 ];
 
 /** Newest first. */
