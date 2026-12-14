@@ -177,6 +177,79 @@ Want more lessons like this? Follow Programming 101 on WhatsApp: https://whatsap
     originalUrl:
       "https://www.linkedin.com/pulse/what-happens-when-you-type-web-address-one-second-journey-ahmad-isah-spy9e/",
   },
+  {
+    slug: "python-or-javascript-let-your-goal-choose",
+    title: "Python or JavaScript? Let your goal choose",
+    description:
+      "Python or JavaScript first? What each language is really good at, why your goal should pick your language, and the mistake that keeps beginners stuck.",
+    date: "2026-12-14",
+    tags: ["Programming 101", "Python", "JavaScript", "learn to code", "beginners"],
+    body: `"Should I learn Python or JavaScript first?" It's the question I get most from beginners, and it stops a lot of people before they write a single line of code. Here's a straight answer.
+
+## First, the good news
+
+Both are excellent. Both are among the most used languages in the world. Both can get you a job. You really can't make a bad choice here. The only bad choice is not choosing.
+
+## Python: reads almost like English
+
+Python was designed to be easy to read. A simple program looks like this:
+
+print("Hello, world")
+
+Where Python shines:
+
+- Data: analysing numbers, spreadsheets and reports.
+- Automation: scripts that do boring tasks for you, like renaming 500 files.
+- AI and machine learning: most AI tools and research are built with Python.
+
+If you love numbers, data or AI, start with Python.
+
+## JavaScript: the language of the web
+
+JavaScript runs inside every web browser on the planet. The same "hello" looks like this:
+
+console.log("Hello, world")
+
+Where JavaScript shines:
+
+- Websites: anything that moves, pops up or updates on a page.
+- Web apps: dashboards, shops, chat apps.
+- Mobile apps: with tools like React Native, one language can build phone apps too.
+
+If you want to see your work on a screen quickly, start with JavaScript.
+
+## Don't ask "which is best?"
+
+Ask "what do I want to build?"
+
+- Websites and apps: JavaScript.
+- Data, automation and AI: Python.
+
+Your goal picks your language, not the other way round.
+
+## The secret nobody tells beginners
+
+Your second language is much easier than your first. Variables, if statements, loops and functions work almost the same in both. Once you know one well, picking up the other takes weeks, not months. Most working developers use both.
+
+## The real mistake
+
+Switching every two weeks. Python this week, JavaScript next week, a new course the week after, and nothing finished. Pick one language and build three small projects with it: a calculator, a to-do list, and something you would actually use.
+
+## The one sentence to remember
+
+Pick the language that matches what you want to build, then stick with it long enough to finish something.
+
+## Try it yourself (no install needed)
+
+- Python: open https://www.programiz.com/python-programming/online-compiler/ then type print("Hello, world") and press Run.
+- JavaScript: on a laptop, press F12 (or right-click and choose Inspect), open the Console tab, type console.log("Hello, world") and press Enter.
+
+You just ran code in both languages. Which one felt more natural?
+
+Want more lessons like this? Follow Programming 101 on WhatsApp: https://whatsapp.com/channel/0029VbE4Vm79mrGj34FBUl1W`,
+    originalUrl:
+      "https://www.linkedin.com/pulse/python-javascript-let-your-goal-choose-ahmad-isah-lcbwe/",
+  },
 ];
 
 /** Newest first. */
