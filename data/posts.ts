@@ -18,36 +18,6 @@ export interface BlogPost {
 
 export const POSTS: BlogPost[] = [
   {
-    slug: "building-trust-into-a-marketplace-with-escrow",
-    title: "Building trust into a marketplace: why Mini Mart started with escrow",
-    description:
-      "The biggest problem with buying from small online sellers isn't price, it's trust. How Mini Mart holds every payment in escrow until delivery.",
-    date: "2026-11-19",
-    tags: ["Mini Mart", "escrow", "marketplace", "Laravel", "React Native", "fintech"],
-    body: `The biggest problem with buying from small online sellers in Nigeria isn't price. It's trust.
-
-"What if I pay and nothing comes?"
-
-So when I built Mini Mart, I started with the money, not the storefront.
-
-Every paid order on Mini Mart is held in escrow. The seller only gets paid after the buyer's order is delivered. Buyers stop gambling, and honest sellers stop losing sales to people who are scared to pay first.
-
-## What's live today
-
-- Multi-vendor: each seller runs their own store, from kitchenware to native fashion
-- Search and browse by store, category and price
-- A React web app, plus native apps on Google Play and the App Store built with React Native
-- A Laravel backend handling orders, payments and escrow release
-
-## The hard part
-
-The hardest part wasn't the UI. It was the order and payment states: paid, held, delivered, released, disputed. Every transition has to be correct, because it's real money.
-
-You can try it at minimart.vetristech.com.
-
-If you're building marketplaces or payment flows, I'd like to hear how you handle escrow and disputes.`,
-  },
-  {
     slug: "design-for-the-failed-transfer-first",
     title: "Design for the failed transfer first: what slows digital payments in Northern Nigeria",
     description:
@@ -73,30 +43,6 @@ The fintechs that win here won't just have the best app. They'll be the ones tha
 → have real people customers can talk to, which is why Moniepoint opening physical offices matters
 
 If you're building for Northern Nigeria, design for the failed transfer first. That's the moment you win or lose trust.`,
-  },
-  {
-    slug: "when-should-a-seller-get-paid-escrow-rules",
-    title: "When should a seller get paid? Mini Mart's escrow release rules",
-    description:
-      "Delivery codes, a 48-hour inspection window, disputes and refunds: the rules that decide when Mini Mart releases a buyer's money to the seller.",
-    date: "2026-11-24",
-    tags: ["Mini Mart", "escrow", "marketplace", "product design", "e-commerce"],
-    body: `When should a seller get paid?
-
-On Mini Mart, buyers pay into escrow, not straight to the seller. Here are the rules today:
-
-1. The buyer pays and the money is held.
-2. At handover, the buyer gives the seller a 4-digit delivery code. The seller enters it and gets paid.
-3. If the buyer never confirms, the money is released automatically after a 48-hour inspection window, unless they open a dispute.
-4. If the seller goes quiet for 48 hours, the buyer can cancel and get a full refund to their wallet.
-
-## The 48-hour question
-
-48 hours is the number I keep going back and forth on.
-
-Sellers want their money faster. Buyers want time to check what they received.
-
-Is 48 hours fair to both sides, or is it too short or too long? It's the trade-off every escrow marketplace has to settle.`,
   },
   {
     slug: "a-payment-webhook-is-not-proof",
