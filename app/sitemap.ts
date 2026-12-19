@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { getPosts } from "@/data/posts";
+import { PROJECTS } from "@/data/portfolio";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-11-27");
@@ -13,6 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(p.date),
       changeFrequency: "yearly" as const,
       priority: 0.7,
+    })),
+    ...PROJECTS.filter((p) => p.image).map((p) => ({
+      url: `${SITE_URL}/projects/${p.id}`,
+      lastModified,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
     })),
     { url: `${SITE_URL}/CV.pdf`, lastModified, changeFrequency: "monthly", priority: 0.6 },
   ];
