@@ -9,8 +9,8 @@ import { SITE_URL } from "@/lib/site";
 
 /**
  * One page per portfolio project, mainly so a shared link (LinkedIn Services, Featured, posts)
- * shows the project's own screenshot instead of a stock picture. The preview image comes from
- * opengraph-image.tsx beside this file.
+ * shows the project's own screenshot instead of a stock picture. The preview images are
+ * pre-rendered (screenshot + name band) in public/projects/og/<id>.jpg.
  */
 const getProject = (id: string) => PROJECTS.find((p) => p.id === id);
 
@@ -27,7 +27,14 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     description: project.summary,
     authors: [{ name: PROFILE_DATA.name, url: SITE_URL }],
     alternates: { canonical: `/projects/${project.id}` },
-    openGraph: { type: "website", url: `${SITE_URL}/projects/${project.id}`, title, description: project.summary },
+    openGraph: {
+      type: "website",
+      url: `${SITE_URL}/projects/${project.id}`,
+      title,
+      description: project.summary,
+      images: [{ url: `${SITE_URL}/projects/og/${project.id}.jpg`, width: 1200, height: 630, alt: `${project.title} screenshot` }],
+    },
+    twitter: { card: "summary_large_image", images: [`${SITE_URL}/projects/og/${project.id}.jpg`] },
   };
 }
 
