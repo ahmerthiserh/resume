@@ -1,7 +1,6 @@
 import { ImageResponse } from "next/og";
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import { PROJECTS } from "@/data/portfolio";
+import { SITE_URL } from "@/lib/site";
 
 /** Link preview for a project page: its screenshot with the title on a dark band. */
 export const size = { width: 1200, height: 630 };
@@ -11,8 +10,13 @@ export const alt = "Project by Ahmad Isah";
 export default async function Image({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const project = PROJECTS.find((p) => p.id === id);
-  const file = project?.image ? join(process.cwd(), "public", project.image) : null;
-  const shot = file ? `data:image/jpeg;base64,${await readFile(file, "base64")}` : null;
+  // Files in public/ are not bundled with the server function on Vercel, so the screenshot is
+  // fetched from the live site rather than read from disk.
+  let shot: string | null = null;
+  if (project?.image) {
+    const res = await fetch(new URL(project.image, SITE_URL)).catch(() => null);
+    if (res?.ok) shot = `data:image/jpeg;base64,${Buffer.from(await res.arrayBuffer()).toString("base64")}`;
+  }
 
   return new ImageResponse(
     (
